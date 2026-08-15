@@ -1,0 +1,1 @@
+window.MALCHY_CONFIG={supabaseUrl:'https://xlkyadieovuqdsljbjro.supabase.co',supabaseKey:'sb_publishable_C3qFvvwY--SXgF7uIuf67w_7FHT24Rm',supportEmail:'akylbekovsamat075@gmail.com'};
